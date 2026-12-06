@@ -31,3 +31,11 @@ Created for educational purposes to understand cryptography, network communicati
 Disclaimer
 
 This project is intended for authorized educational and cybersecurity learning environments only.
+
+Python-AES-Encryption-Socket-Server/
+│
+├── server.py
+├── client.py
+├── README.md
+├── requirements.txt
+└── .gitignore
